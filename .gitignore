@@ -1,0 +1,25 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node (if tooling is added later)
+node_modules/
+
+# Vendored p5.js / ml5 — index.html uses CDN, no need to commit large libs
+libraries/
+p5.js
+p5.sound.min.js
+ml5.min.js
+
+# Build / temp
+dist/
+.cache/
+*.log
+*.tmp
