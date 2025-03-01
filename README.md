@@ -1,5 +1,8 @@
 # Worm against Sanity
 
+[![p5.js](https://img.shields.io/badge/p5.js-1.11-ED225D)](https://p5js.org)
+[![ml5.js](https://img.shields.io/badge/ml5.js-1.x-2E86DE)](https://ml5js.org)
+
 A p5.js side-scroller where you control a girl dodging worms. Movement
 is keyboard, jumping is a **closed-fist gesture** detected from your
 webcam via ml5.js HandPose.
