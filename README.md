@@ -7,7 +7,7 @@ A p5.js side-scroller where you control a girl dodging worms. Movement
 is keyboard, jumping is a **closed-fist gesture** detected from your
 webcam via ml5.js HandPose.
 
-Built for my Spring 2024 Intro to IM class.
+Built for my Spring 2025 Intro to IM class.
 
 ## Play it online
 
